@@ -6,7 +6,7 @@ const PORT = 3000;
 app.get('/', (req, res) => {
     fs.readFile('pages/home.html', 'utf-8', (err, data) => {
         if (err) {
-            res.status(500).send('Error reading file');
+            res.status(500).send('Error reading file'); 
             return;
         }
 
